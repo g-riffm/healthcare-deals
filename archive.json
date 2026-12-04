@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-04",
+    "file": "reports/2026-12-04.html",
+    "deal_count": 15,
+    "pursue_count": 0
+  },
+  {
     "date": "2026-11-28",
     "file": "reports/2026-11-28.html",
     "deal_count": 18,
@@ -63,12 +69,6 @@
     "date": "2026-09-18",
     "file": "reports/2026-09-18.html",
     "deal_count": 9,
-    "pursue_count": 0
-  },
-  {
-    "date": "2026-09-11",
-    "file": "reports/2026-09-11.html",
-    "deal_count": 0,
     "pursue_count": 0
   }
 ]
